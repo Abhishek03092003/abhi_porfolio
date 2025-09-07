@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhishek Dudigam | Python Full‑Stack Developer</title>
+  <meta name="description" content="Portfolio of Abhishek Dudigam – Python Ful-Stack Developer. Projects, skills, internships, and contact details." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0e14; --card:#111625; --muted:#7a8699; --text:#eef2ff; --brand:#5b8cff; --brand-2:#8a5bff; --accent:#20c997;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0; padding:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial; color:var(--text); background:linear-gradient(180deg,#090c12 0%, #0b0e14 60%, #0f1220 100%);} 
+    a{color:var(--brand); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1040px;margin:0 auto;padding:24px}
+    header{position:sticky; top:0; backdrop-filter:saturate(160%) blur(8px); background:rgba(11,14,20,.6); border-bottom:1px solid rgba(255,255,255,.06); z-index:20}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+    .brand{font-weight:800; letter-spacing:.2px; font-size:18px}
+    .chip{display:inline-flex; align-items:center; gap:6px; background:linear-gradient(135deg,var(--brand),var(--brand-2)); color:#fff; padding:6px 10px; border-radius:999px; font-size:12px}
+    .links{display:flex; gap:16px; flex-wrap:wrap}
+
+    .hero{display:grid; grid-template-columns:1.2fr .8fr; gap:28px; align-items:center; padding:40px 0}
+    .hero h1{font-size:40px; line-height:1.1; margin:0}
+    .hero p{color:var(--muted); margin:12px 0 20px}
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:12px 16px; border-radius:12px; background:linear-gradient(135deg,var(--brand),var(--brand-2)); color:white; font-weight:600; border:0}
+    .btn.ghost{background:#1a2136; border:1px solid #2a3458}
+
+    .grid{display:grid; gap:18px}
+    .cards{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+    .card{background:linear-gradient(180deg,#121729, #0f1424); border:1px solid #202b46; border-radius:16px; padding:18px}
+    .card h3{margin:0 0 8px}
+    .muted{color:var(--muted)}
+
+    section{padding:28px 0}
+    h2{margin:0 0 12px; font-size:24px}
+    .pill{display:inline-block; padding:8px 12px; background:#141a2e; border:1px solid #223058; border-radius:999px; font-size:13px}
+
+    footer{padding:40px 0; color:var(--muted); border-top:1px solid rgba(255,255,255,.06)}
+    .row{display:flex; gap:10px; flex-wrap:wrap}
+
+    /* Responsive */
+    @media (max-width: 860px){
+      .hero{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Abhishek Dudigam</div>
+      <nav class="links">
+        <a class="btn" href="#about">About</a>
+        <a class="btn" href="#skills">Skills</a>
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#experience">Experience</a>
+        <a class="btn" href="#education">Education</a>
+        <a class="btn" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <span class="chip">Python Full‑Stack Developer</span>
+        <h1>Hi, I'm Abhishek — I build clean, functional web apps.</h1>
+        <p>Fresher developer with hands-on projects in Django REST + React, JavaScript, and SQL. Actively seeking Python/Web Developer roles.</p>
+        <div class="row">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </div>
+        <p class="muted" style="margin-top:12px">📍 Hyderabad, Telangana · 📩 <a href="mailto:dudigamabhishek2003@gmail.com">dudigamabhishek2003@gmail.com</a> · ☎️ +91 6305382273</p>
+      </div>
+      <div class="card">
+        <h3>Quick Links</h3>
+        <div class="grid" style="gap:10px">
+          <a class="pill" href="https://www.linkedin.com/in/abhishek-dudigam" target="_blank">LinkedIn</a>
+          <a class="pill" href="https://github.com/Abhishek03092003" target="_blank">GitHub </a>
+          <a class="pill" href="Abhishek_Dudigam_Resume.pdf" target="_blank">Download Resume (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About</h2>
+      <div class="card">
+        <p>
+          Proactive and detail-oriented <strong>Full Stack Python Developer</strong> with <strong>2</strong> years of experience in developing end-to-end web applications using Django, React.js, HTML, CSS, JavaScript, SQL, and RESTful APIs. Skilled in building scalable backend systems and responsive, dynamic frontends with a focus on clean code, performance, and user experience. Adept at working in collaborative, Agile environments to deliver high-quality solutions.
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid cards">
+        <div class="card"><h3>Languages</h3><p class="muted">Python, JavaScript</p></div>
+        <div class="card"><h3>Web</h3><p class="muted">HTML, CSS, React (Beginner), Responsive Design</p></div>
+        <div class="card"><h3>Frameworks</h3><p class="muted">Django, Django REST Framework</p></div>
+        <div class="card"><h3>Databases</h3><p class="muted">SQL (Oracle), PL/SQL (Beginner)</p></div>
+        <div class="card"><h3>Tools</h3><p class="muted">Git, VS Code</p></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Bus Ticket Booking App</h3>
+          <p class="muted">Django REST + React · Secure login (DRF Token), real‑time seat booking, admin for routes & buses.</p>
+          <div class="row">
+            <a class="pill" href="#">GitHub</a>
+            <a class="pill" href="#">Live Demo</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Live Weather Forecast</h3>
+          <p class="muted">HTML, CSS, JavaScript · Real‑time weather via API with responsive UI.</p>
+          <div class="row">
+            <a class="pill" href="#">GitHub</a>
+            <a class="pill" href="#">Live Demo</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Responsive Restaurant Website</h3>
+          <p class="muted">Django, HTML · Dynamic menu display with simple order flow & admin.</p>
+          <div class="row">
+            <a class="pill" href="#">GitHub</a>
+            <a class="pill" href="#">Live Demo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Internship Experience</h2>
+      <div class="grid cards">
+        <div class="card">
+          <h3>Web Development Intern — Prodigy InfoTech <span class="muted">(Feb 2025)</span></h3>
+          <ul>
+            <li>Completed scenario‑based front‑end tasks using HTML, CSS, JavaScript.</li>
+            <li>Implemented responsive web design for better UX.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>MEMS Intern — Bharat Dynamics Limited <span class="muted">(Jun 2023)</span></h3>
+          <ul>
+            <li>Researched defense & aerospace applications of MEMS.</li>
+            <li>Analyzed integration in missile sensors and guidance systems.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="grid cards">
+        <div class="card">
+          <h3>MVSR Engineering College</h3>
+          <p class="muted">B.E., Electronics & Communication Engineering · 2020–2024 · CGPA: 6.96</p>
+        </div>
+        <div class="card">
+          <h3>Srinidhi Junior College</h3>
+          <p class="muted">Intermediate (MPC) · 2018–2020 · CGPA: 9.3</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certs">
+      <h2>Certifications</h2>
+      <div class="card">
+        <ul>
+          <li>Certified in Python, HTML, CSS, JavaScript, SQL</li>
+          <li>Certificate of Participation - Bharat Dynamics Limited Internship</li>
+          <li>Certificate of Participation - Web Development Intern in Prodigy InfoTech </li>
+          <li>Certificate of Participation - AI&ML in Ybi Foundation</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>📧 Email: <a href="mailto:dudigamabhishek2003@gmail.com">dudigamabhishek2003@gmail.com</a></p>
+        <p>🔗 LinkedIn: <a target="_blank" href="https://www.linkedin.com/in/abhishek-dudigam">https://www.linkedin.com/in/abhishek-dudigam</a></p>
+        <p>💻 GitHub: <a target="_blank" href="https://github.com/Abhishek03092003">https://github.com/Abhishek03092003</a></p>
+        <p>📞 Phone: +91 6305382273</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="y"></span> Abhishek Dudigam · Built with HTML/CSS. Ready for GitHub Pages/Netlify.</div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
